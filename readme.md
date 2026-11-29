@@ -91,10 +91,12 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Adobe XD](https://www.adobe.com/products/xd.html) - Share your story with designs that look and feel like the real thing. Wireframe, animate, prototype, collaborate, and more — it's all right here, all in one place.
 - [Sketch](https://www.sketch.com) - Create, prototype, collaborate, and bring your ideas to life with the design platform used by over one million people — from freelancers, to the world's largest teams.
 - [Whimsical](https://whimsical.com) - Communicate visually at the speed of thought – collaborative flowcharts, wireframes, sticky notes, and mind maps.
+- [Kite](https://kite.new) - Design tool your AI agents and your team share: Claude, Cursor or Codex draw editable layers through a hosted MCP server, and any frame copies out as HTML, React or Tailwind. Free plan available.
 - [Undesign](https://undesign.learn.uno) - Collection of free design tools and resources for makers, developers and designers.
 - [FlyonUI](https://flyonui.com/) - The Easiest Components Library For Tailwind CSS.
 - [Shadcn Studio](https://shadcnstudio.com/) - Preview your theme changes across different components and layouts.
 - [AppScreen](https://appscreen.pro) - Browser editor for App Store and Google Play screenshots: put app screens in iPhone or Android frames, add captions and backgrounds, and export at store sizes. Free, no sign-up, no watermark.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. Source-available (PolyForm Shield).
 
 ### 🌐 HOW THE WEB WORKS?
 
@@ -242,6 +244,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Optimizeimages](https://www.optimizeimages.com) - Optimize images online with this free tool, compress & convert images in PNG, JPEG, SVG, AVIF, WebP and GIF formats, and even get picture HTML tags for correct implementation.
 - [ReadyTools HTML and CSS Generator](https://www.readytools.co/code-hub/) - Effortlessly create HTML and CSS code with ReadyTools Code Hub. Enhance your website's appearance by copying generated buttons.
 - [Pic2Vector](https://pic2vector.com/) - Free PNG/JPG/WebP to SVG converter that runs locally in the browser (vtracer + WebAssembly). No upload, no signup, no watermark.
+- [Mint 3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) - Paste a GLB or glTF link, preview it live and copy ready-made `<model-viewer>` embed code for HTML, Shopify, WordPress, Wix or React. Free, no signup.
 
 ### 👓 ACCESSIBILITY
 
@@ -349,11 +352,11 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [GetYouTubeTranscript API](https://getyoutubetranscript.com/docs) - REST API for YouTube video transcripts in any caption language, plus YouTube search, channel and playlist data. Free credits on sign-up.
 - [Datacircle](https://api.datacircle.dev/v1) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
+- [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 
 ### 🛠 DEVELOPER TOOLS
 
 - [BestJSON](https://bestjson.com/) - Free browser-based JSON formatting, validation and comparison without signup or input upload; strict formatting preserves original numeric tokens.
-
 - [Markstream](https://markstream.simonhe.me/) - An open-source streaming Markdown renderer for AI chat interfaces, with Vue, React, Svelte, and Angular packages plus Mermaid, KaTeX, code highlighting, and safe HTML support.
 - [DevToolLab](https://devtoollab.com) - A comprehensive platform that helps developers discover and explore the best tools for their development workflow. Features tools across various categories with user reviews and recommendations.
 - [All Tools Verse](https://alltoolsverse.com/) - A searchable directory of 1,000+ free browser-based tools, including 95 developer utilities for JSON, CSS, SQL, regex, code conversion, and more. No signup required.
@@ -378,6 +381,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [ToolKnit Text Diff](https://toolknit.com/tools/text-diff.html) - Compare two texts line by line in the browser, with unified or side-by-side views and counts of added, removed and unchanged lines.
 - [BrewPage](https://brewpage.app/) - Free hosting for HTML pages, static sites, Markdown, JSON and files: one POST, the web editor or its MCP server returns a shareable HTTPS link, with no signup or API key. Links last up to 30 days (90 with a free account).
 - [icodelab Code Formatter and Minifier](https://icodelab.dev/en/tools/format-minify) - Format, minify and validate JSON, JavaScript, CSS, HTML, XML, PHP, YAML and Markdown in the browser with Prettier, with the exact line and column of a syntax error. Free, no signup, code is never sent to a server.
+- [Cron Expression Generator](https://bestlatestapps.com/tools/cron-generator/) - Explain a cron expression in plain English, list its next run times, or build a new schedule (Linux and Quartz syntax).
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free in-browser JSON tools that auto-fix broken JSON and list every change, plus a tree editor, Excel to JSON and code generators for TypeScript, Go, Kotlin and more. No signup, nothing uploaded.
 
 ### 📖 ONLINE LEARNING RESOURCES
