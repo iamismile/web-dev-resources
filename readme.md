@@ -73,7 +73,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [OverAPI](https://overapi.com) - Collection Of Cheat Sheets.
 - [Awesome Cheatsheets](https://lecoupa.github.io/awesome-cheatsheets/) - Awesome cheatsheets for popular programming languages, frameworks and development tools.
 - [CheatGrid](https://www.cheatgrid.com/web-development/0022-react-frontend-framework-cheat-sheet?search=react) - Developer cheat sheets for web development, programming languages, DevOps, AI, and more.
-- [GitSheet](https://gitsheet.wtf) - A dead simple git cheatsheet.
 - [HTML5 Doctor](https://html5doctor.com/element-index/) - A quick reference for elements that are new or redefined in HTML5.
 - [HTML5 Canvas Cheat Sheet ](https://simon.html5.org/dump/html5-canvas-cheat-sheet.html) - HTML5 Canvas Cheat Sheet.
 - [Cheatography](https://cheatography.com/programming/) - Programming Cheat Sheets.
@@ -113,7 +112,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [HTML Shark](https://html-shark.com) - Smart moves and dirty tricks for coding websites, effects and elements in HTML.
 - [CSS3 Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference) - CSS reference by MDN.
 - [CSS Reference](https://cssreference.io) - A free visual guide to CSS.
-- [CSS Layout](https://csslayout.io) - A collection of popular layouts and patterns made with CSS.
 - [Modern CSS Solutions](https://moderncss.dev) - A series examining modern CSS solutions to problems.
 - [CSS Diner](https://flukeout.github.io) - A fun game to help you learn and practice CSS selectors.
 - [Flexbox Froggy](https://flexboxfroggy.com) - A game that helps you to learn CSS Flex.
@@ -173,8 +171,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Picular](https://picular.co) - The color of anything.
 - [Colorable](https://colorable.jxnblk.com) - Choose font colors based on your background color.
 - [Happy Hues](https://www.happyhues.co) - Curated colors in context.
-- [Branition Colors](https://branition.com/colors) - Hand-curated collection of color pallets best fitted for branding.
-- [Color Picker](https://www.readytools.co/tools/color-picker/) - Get a free color picker with color names, hex, rgb and hsl codes.
 - [Color Palettes](https://www.readytools.co/color-palette/) - Free categorized Color Palettes for your projects. Get hex and rgb codes.
 - [Color Contrast Checker](https://www.readytools.co/color/color-contrast-checker/) - Check color contrast easily to ensure your designs are accessible and visually appealing.
 - [Color Gradient Generator](https://www.readytools.co/color/color-gradient-generator/) - Create stunning color gradients effortlessly.
@@ -205,7 +201,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 
 - [Ionicons](https://ionicons.com) - Open-Sourced and MIT licensed icon pack.
 - [Font Awesome](https://fontawesome.com) - Vector icons and social logos.
-- [Material Icons](https://material.io/resources/icons/?style=baseline) - Material icons are delightful, beautifully crafted symbols for common actions and items. Download on desktop to use them in your digital products for Android, iOS, and web.
 - [Icones](https://icones.js.org) - Icons collection.
 - [icons8](https://icons8.com/icons) - Download free icons in PNG and SVG.
 - [flaticon](https://www.flaticon.com) - Free vector icons in SVG, PSD, PNG, EPS format or as ICON FONT.
@@ -224,7 +219,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [RealFaviconGenerator](https://realfavicongenerator.net) - Favicon generator
 - [Favicon Maker](https://formito.com/tools/favicon) - Free Favicon maker.
 - [Zyff Favicon Generator](https://www.zyff.app/tools/favicon-generator) - Turns one image into a multi-size .ico, PNG and Apple touch icons, a maskable icon and a web manifest, plus the HTML tags to paste.
-- [App Icon Generator](https://launchyourapp.dev/tools/app-icon-generator) - App Icon Generator.
 - [Meta Tags](https://metatags.io) - Meta Tags generator, preview how your webpage will look on Google, Facebook, Twitter and more!
 - [Clippy](https://bennettfeely.com/clippy/) - CSS clip-path maker.
 - [i Hate Regex](https://ihateregex.io) - i Hate Regex is a regex cheat sheet that also explains the commonly used expressions so that you understand it.
@@ -235,7 +229,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [CSS Grid Generator](https://grid.layoutit.com) - Quickly design web layouts, and get HTML and CSS code. Learn CSS Grid visually and build web layouts with our interactive CSS Grid Generator.
 - [Responsive CSS Grid Generator](https://cssgridgenerator.net) - Draw a CSS Grid layout at each breakpoint and copy CSS with the media queries already written. Also covers subgrid, masonry and container queries.
 - [CSS Scroll Shadows](https://css-scroll-shadows.now.sh) - Adjust the controls (👇) and see the CSS scroll shadows change.
-- [CSS Shadow Generator](https://brumm.af/shadows) - Make a smooth shadow.
 - [Haikei](https://haikei.app) - Generate unique SVG design assets.
 - [transform](https://transform.tools) - Transform | A polyglot web converter.
 - [Perflink | JS Benchmarks](https://perf.link) - JavaScript performance benchmarks you can share via URL.
@@ -260,7 +253,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701?activetab=pivot:overviewtab)
 - [FluentTerminal](https://github.com/felixse/FluentTerminal)
 - [Hyper](https://hyper.is)
-- [Cmder](https://cmder.net//)
 
 ### 📝 ONLINE IDE, EDITOR
 
@@ -395,6 +387,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [InterviewBit](https://www.interviewbit.com/practice/) - Practice coding, interview questions, and challenges to level up your skills.
 - [Scaler Blogs](https://www.scaler.com/blog/) - Navigate the tech career with comprehensive roadmap articles, guiding the tech aspirants from the beginner to expert level in the ever-evolving tech industry.
 - [PerfectBugReport.io](https://www.perfectbugreport.io/) - A simple checklist of the essential items to include in bug reports.
+- [Swavent Guides](https://swavent.com/en/guides) - Expert Shopify guides for store owners, with practical step-by-step guides on Shopify development, speed, SEO and store setup.
 
 ### 🧑 RESUME
 
@@ -403,7 +396,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Resume Now](https://www.resume-now.com/resume/builder) - It Only Takes A Few Minutes. An online resume maker shouldn't take long to use—and our free-to-use resume builder doesn't.
 - [Canva](https://www.canva.com/create/resumes/) - With Canva's free resume builder, applying for your dream job is easy and fast. Choose from hundreds of free.
 - [novoresume](https://novoresume.com) - Make a perfect resume in 2020 and get your dream job using the free resume builder. Select a template. Personalize it.
-- [RX-Resume](https://rx-resume.web.app) - Easily build your resume.
 - [Overleaf](https://www.overleaf.com/) - Overleaf is a LaTeX editor which can be used to create ATS friendly resumes.
 - [SpicyChai LaTeX](https://latex.spicychai.com/) - Online LaTeX editor with AI-powered template population and real-time PDF preview. Great for creating ATS friendly resumes with pre-built templates.
 - [Resume Worded](https://resumeworded.com/) - Resume Worded can be used to check whether your resume is ATS friendly or not.
