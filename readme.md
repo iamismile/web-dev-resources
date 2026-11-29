@@ -352,7 +352,6 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 ### 🛠 DEVELOPER TOOLS
 
 - [BestJSON](https://bestjson.com/) - Free browser-based JSON formatting, validation and comparison without signup or input upload; strict formatting preserves original numeric tokens.
-
 - [Markstream](https://markstream.simonhe.me/) - An open-source streaming Markdown renderer for AI chat interfaces, with Vue, React, Svelte, and Angular packages plus Mermaid, KaTeX, code highlighting, and safe HTML support.
 - [DevToolLab](https://devtoollab.com) - A comprehensive platform that helps developers discover and explore the best tools for their development workflow. Features tools across various categories with user reviews and recommendations.
 - [All Tools Verse](https://alltoolsverse.com/) - A searchable directory of 1,000+ free browser-based tools, including 95 developer utilities for JSON, CSS, SQL, regex, code conversion, and more. No signup required.
@@ -377,6 +376,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [ToolKnit Text Diff](https://toolknit.com/tools/text-diff.html) - Compare two texts line by line in the browser, with unified or side-by-side views and counts of added, removed and unchanged lines.
 - [BrewPage](https://brewpage.app/) - Free hosting for HTML pages, static sites, Markdown, JSON and files: one POST, the web editor or its MCP server returns a shareable HTTPS link, with no signup or API key. Links last up to 30 days (90 with a free account).
 - [icodelab Code Formatter and Minifier](https://icodelab.dev/en/tools/format-minify) - Format, minify and validate JSON, JavaScript, CSS, HTML, XML, PHP, YAML and Markdown in the browser with Prettier, with the exact line and column of a syntax error. Free, no signup, code is never sent to a server.
+- [Cron Expression Generator](https://bestlatestapps.com/tools/cron-generator/) - Explain a cron expression in plain English, list its next run times, or build a new schedule (Linux and Quartz syntax).
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free in-browser JSON tools that auto-fix broken JSON and list every change, plus a tree editor, Excel to JSON and code generators for TypeScript, Go, Kotlin and more. No signup, nothing uploaded.
 
 ### 📖 ONLINE LEARNING RESOURCES
