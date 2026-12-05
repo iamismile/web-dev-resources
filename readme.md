@@ -127,6 +127,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [UI Snippets](https://ui-snippets.dev/) - Even more CSS animations.
 - [Keyframes](https://keyframes.app) - Create basic or complex CSS @keyframe animations with a visual timeline editor.
 - [Animista](https://animista.net) - Play with a collection of ready to use CSS animations.
+- [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animations with live demos and simple settings; each page gives a plain-words prompt to paste into an AI assistant.
 - [BEM](https://9elements.com/bem-cheat-sheet) - BEM naming cheat sheet.
 - [Autoprefixer](https://autoprefixer.github.io) - Autoprefixer is a PostCSS plugin which parses your CSS and adds vendor prefixes.
 - [CSS Formatter](https://www.cleancss.com/css-beautify/) - Online CSS Formatter, CSS Beautifier.
