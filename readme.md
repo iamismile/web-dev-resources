@@ -376,6 +376,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [icodelab Code Formatter and Minifier](https://icodelab.dev/en/tools/format-minify) - Format, minify and validate JSON, JavaScript, CSS, HTML, XML, PHP, YAML and Markdown in the browser with Prettier, with the exact line and column of a syntax error. Free, no signup, code is never sent to a server.
 - [Cron Expression Generator](https://bestlatestapps.com/tools/cron-generator/) - Explain a cron expression in plain English, list its next run times, or build a new schedule (Linux and Quartz syntax).
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free in-browser JSON tools that auto-fix broken JSON and list every change, plus a tree editor, Excel to JSON and code generators for TypeScript, Go, Kotlin and more. No signup, nothing uploaded.
+- [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online developer tools: code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup required.
 - [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 
