@@ -189,6 +189,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Remove Photo Data](https://removephotodata.com/) - Remove personal data from photos before sharing them on the internet.
 - [befunky](https://www.befunky.com) - BeFunky's all-in-one online Creative Platform has everything you need to easily edit photos, create graphic designs, and make photo collages.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=iamismile) - Convert JFIF images to JPG or PNG in the browser, no upload and no re-compression, with batch ZIP download.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - Free client-side browser GIF, WebP, and APNG editor to trim, crop, resize, compress, add animated text, and generate sprite sheets with zero file uploads and no sign-up.
 
 ### 🎨 ILLUSTRATIONS
 
@@ -376,6 +377,8 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Cron Expression Generator](https://bestlatestapps.com/tools/cron-generator/) - Explain a cron expression in plain English, list its next run times, or build a new schedule (Linux and Quartz syntax).
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free in-browser JSON tools that auto-fix broken JSON and list every change, plus a tree editor, Excel to JSON and code generators for TypeScript, Go, Kotlin and more. No signup, nothing uploaded.
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online developer tools: code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup required.
+- [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
+- [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
