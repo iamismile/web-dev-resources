@@ -362,6 +362,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Jsonic](https://jsonic.io) - Free in-browser toolkit to format, validate, and repair JSON, convert JSON to CSV/YAML/XML, and decode JWTs. No signup, runs entirely client-side.
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - Free browser-local preflight checker for Shopify product CSV files with exact row and column findings and conservative fixes. No signup or file upload.
 - [HTTP Status Codes Reference](https://nutilz.com/http-status-codes) - Searchable reference for every HTTP status code (1xx-5xx) with plain-English explanations and usage guidance. Free, no signup required.
+- [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses. No account or API request needed.
 - [Tura](https://github.com/Tura-AI/tura) - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it.
 - [Agent QA](https://github.com/vostride/agent-qa) - Run natural-language regression tests against web applications through a CLI or MCP, retaining execution memory and adapting tests to UI changes.
 - [npm trends](https://www.npmtrends.com) - Which NPM package should you use? Compare NPM package download stats over time. Spot trends, pick the winner.
