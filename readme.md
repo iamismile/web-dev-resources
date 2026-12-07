@@ -348,6 +348,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
+- [Chain.Love](https://www.chain.love/) - Open-source (CC-BY-SA-4.0) Web3 infrastructure and API directory comparing RPC APIs, explorers, wallets, bridges, faucets, oracles, analytics, storages, security tools, and SDKs across 138 blockchains. Includes a public no-auth JSON networks API and a free, keyless hosted MCP gateway (`https://app.chain.love/mcp`) for service discovery.
 
 ### 🛠 DEVELOPER TOOLS
 
