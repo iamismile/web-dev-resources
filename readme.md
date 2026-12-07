@@ -381,6 +381,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online developer tools: code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup required.
 - [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
+- [PreviewShip](https://previewship.com) - Instant static preview hosting for HTML, Markdown, PDF, and pre-built frontend folders (`dist`/`build`/`out`) with fixed shareable HTTPS URLs via browser, CLI (`npx previewship`), or MCP server (`npx previewship-mcp`). Free tier includes 1 project (15 MB/upload, 5 deploys/day, 3-day retention, no card) plus 24-hour no-signup guest previews.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
