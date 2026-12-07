@@ -381,6 +381,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online developer tools: code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup required.
 - [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
+- [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
