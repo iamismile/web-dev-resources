@@ -127,6 +127,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [UI Snippets](https://ui-snippets.dev/) - Even more CSS animations.
 - [Keyframes](https://keyframes.app) - Create basic or complex CSS @keyframe animations with a visual timeline editor.
 - [Animista](https://animista.net) - Play with a collection of ready to use CSS animations.
+- [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animations with live demos and simple settings; each page gives a plain-words prompt to paste into an AI assistant.
 - [BEM](https://9elements.com/bem-cheat-sheet) - BEM naming cheat sheet.
 - [Autoprefixer](https://autoprefixer.github.io) - Autoprefixer is a PostCSS plugin which parses your CSS and adds vendor prefixes.
 - [CSS Formatter](https://www.cleancss.com/css-beautify/) - Online CSS Formatter, CSS Beautifier.
@@ -189,6 +190,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Remove Photo Data](https://removephotodata.com/) - Remove personal data from photos before sharing them on the internet.
 - [befunky](https://www.befunky.com) - BeFunky's all-in-one online Creative Platform has everything you need to easily edit photos, create graphic designs, and make photo collages.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=iamismile) - Convert JFIF images to JPG or PNG in the browser, no upload and no re-compression, with batch ZIP download.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - Free client-side browser GIF, WebP, and APNG editor to trim, crop, resize, compress, add animated text, and generate sprite sheets with zero file uploads and no sign-up.
 
 ### 🎨 ILLUSTRATIONS
 
@@ -345,6 +347,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Datacircle](https://api.datacircle.dev/v1) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
+- [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
 
 ### 🛠 DEVELOPER TOOLS
 
@@ -376,6 +379,9 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Cron Expression Generator](https://bestlatestapps.com/tools/cron-generator/) - Explain a cron expression in plain English, list its next run times, or build a new schedule (Linux and Quartz syntax).
 - [Online JSON Formatter](https://online-json-formatter-ten.vercel.app/) - Free in-browser JSON tools that auto-fix broken JSON and list every change, plus a tree editor, Excel to JSON and code generators for TypeScript, Go, Kotlin and more. No signup, nothing uploaded.
 - [cv.cm Online Clipboard](https://cv.cm/en/clip/) - Paste text, Markdown or rich HTML, attach images, video or files up to 32 MB, and share it all through one short link. No account; each note is deleted after 10 views or 24 hours.
+- [iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online developer tools: code playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, text diff and regex testing. No signup required.
+- [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
+- [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
