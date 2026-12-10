@@ -385,6 +385,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
 - [PreviewShip](https://previewship.com) - Instant static preview hosting for HTML, Markdown, PDF, and pre-built frontend folders (`dist`/`build`/`out`) with fixed shareable HTTPS URLs via browser, CLI (`npx previewship`), or MCP server (`npx previewship-mcp`). Free tier includes 1 project (15 MB/upload, 5 deploys/day, 3-day retention, no card) plus 24-hour no-signup guest previews.
+- [500Toolbox](https://www.500toolbox.com/) - A toolbox of 500+ free tools across 20 categories, including JSON, text, image, PDF and other developer utilities. 467 tools run on the user's device, and 51 heavier conversions process on the server with files deleted after processing.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
