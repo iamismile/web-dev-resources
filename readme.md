@@ -404,6 +404,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [PerfectBugReport.io](https://www.perfectbugreport.io/) - A simple checklist of the essential items to include in bug reports.
 - [Swavent Guides](https://swavent.com/en/guides) - Expert Shopify guides for store owners, with practical step-by-step guides on Shopify development, speed, SEO and store setup.
 - [Aethel](https://aethel.pro/practice) - Free interview practice for developer roles and levels, no account; each answer gets an instant check that quotes your own words.
+- [Código ao Ponto](https://codigoaoponto.com/en/tools) - Free online tools for developers and QA: generators and validators for Brazilian CPF, CNPJ, RG and CNH, test credit cards (Luhn), JWT decoder, regex tester, cron and JSON utilities.
 
 ### 🧑 RESUME
 
