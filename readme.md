@@ -360,6 +360,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [JSON Server](https://github.com/typicode/json-server) - Get a full fake REST API with zero coding in less than 30 seconds (seriously). Created with <3 for front-end developers who need a quick back-end for prototyping and mocking.
 - [JSONing](https://jsoning.com/api/) - Instantly Mock a REST API from a JSON Object for Testing and Prototyping.
 - [Jsonic](https://jsonic.io) - Free in-browser toolkit to format, validate, and repair JSON, convert JSON to CSV/YAML/XML, and decode JWTs. No signup, runs entirely client-side.
+- [Formatide JSON to CSV](https://formatide.com/json-to-csv) - Export flat JSON arrays with a chosen column order and comma, semicolon, tab or pipe delimiters. Free, with batch ZIP export and no account or file upload.
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - Free browser-local preflight checker for Shopify product CSV files with exact row and column findings and conservative fixes. No signup or file upload.
 - [HTTP Status Codes Reference](https://nutilz.com/http-status-codes) - Searchable reference for every HTTP status code (1xx-5xx) with plain-English explanations and usage guidance. Free, no signup required.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses. No account or API request needed.
