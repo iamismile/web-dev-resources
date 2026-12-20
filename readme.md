@@ -246,6 +246,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Accessibility Blog - Medium](https://uxdesign.cc/designing-for-accessibility-is-not-that-hard-c04cc4779d94) - Seven easy-to-implement guidelines to design a more accessible web.
 - [Accessibility Blog - Dev](https://dev.to/erhannah/13-ways-to-level-up-your-site-s-accessibility-22c6) - 13 ways to level up your site's accessibility.
 - [Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet) - Practical approaches to Universal Design for making your website/webapp accessible to everyone.
+- [WCAGKit Touch Target and Focus Contrast Calculator](https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/) - Free client-side browser tool to verify WCAG 2.2 24x24px target size spacing and focus indicator contrast, with copyable CSS fixes and no login required.
 
 ### 📉 SITE ANALYZERS
 
