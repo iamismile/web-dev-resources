@@ -192,6 +192,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=iamismile) - Convert JFIF images to JPG or PNG in the browser, no upload and no re-compression, with batch ZIP download.
 - [Offline GIF Editor](https://offlinegifeditor.com/) - Free client-side browser GIF, WebP, and APNG editor to trim, crop, resize, compress, add animated text, and generate sprite sheets with zero file uploads and no sign-up.
 - [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser tools to compress, resize and convert images (JPG, PNG, WebP, AVIF, SVG), plus PDF and video utilities; files are processed on your device and never uploaded.
+- [cv.cm AI Image Upscaler](https://cv.cm/en/image-upscaler/) - Enlarge a photo or illustration 2× or 4× with Real-ESRGAN running in the browser, and save it as PNG, JPG or WebP (up to about 16 megapixels). Free, no signup, the image is not uploaded.
 
 ### 🎨 ILLUSTRATIONS
 
@@ -247,6 +248,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Accessibility Blog - Medium](https://uxdesign.cc/designing-for-accessibility-is-not-that-hard-c04cc4779d94) - Seven easy-to-implement guidelines to design a more accessible web.
 - [Accessibility Blog - Dev](https://dev.to/erhannah/13-ways-to-level-up-your-site-s-accessibility-22c6) - 13 ways to level up your site's accessibility.
 - [Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet) - Practical approaches to Universal Design for making your website/webapp accessible to everyone.
+- [WCAGKit Touch Target and Focus Contrast Calculator](https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/) - Free client-side browser tool to verify WCAG 2.2 24x24px target size spacing and focus indicator contrast, with copyable CSS fixes and no login required.
 
 ### 📉 SITE ANALYZERS
 
@@ -349,6 +351,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
+- [AllRatesToday](https://allratestoday.com/open-api/) - Exchange rate REST API with ECB reference rates for about 30 currencies, no key needed. A free API key adds mid-market rates and official central bank and tax authority rates.
 
 ### 🛠 DEVELOPER TOOLS
 
@@ -386,6 +389,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
 - [PreviewShip](https://previewship.com) - Instant static preview hosting for HTML, Markdown, PDF, and pre-built frontend folders (`dist`/`build`/`out`) with fixed shareable HTTPS URLs via browser, CLI (`npx previewship`), or MCP server (`npx previewship-mcp`). Free tier includes 1 project (15 MB/upload, 5 deploys/day, 3-day retention, no card) plus 24-hour no-signup guest previews.
+- [500Toolbox](https://www.500toolbox.com/) - A toolbox of 500+ free tools across 20 categories, including JSON, text, image, PDF and other developer utilities. 467 tools run on the user's device, and 51 heavier conversions process on the server with files deleted after processing.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
