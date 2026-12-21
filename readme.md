@@ -353,6 +353,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
 - [AllRatesToday](https://allratestoday.com/open-api/) - Exchange rate REST API with ECB reference rates for about 30 currencies, no key needed. A free API key adds mid-market rates and official central bank and tax authority rates.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free, zero-auth OpenAPI 3.1 medical reference & clinical calculator API (CORS enabled, 60 validated clinical tools, 52 health quiz methodologies, 134,700+ Vietnam medical facilities), 12-tool Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`), and 5 `SKILL.md` agent skills (`v1.2.0`, educational reference only).
 
 ### 🛠 DEVELOPER TOOLS
 
