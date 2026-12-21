@@ -96,6 +96,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Shadcn Studio](https://shadcnstudio.com/) - Preview your theme changes across different components and layouts.
 - [AppScreen](https://appscreen.pro) - Browser editor for App Store and Google Play screenshots: put app screens in iPhone or Android frames, add captions and backgrounds, and export at store sizes. Free, no sign-up, no watermark.
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native design app built in Rust that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. Source-available (PolyForm Shield).
+- [TrueDraft CAD](https://www.truedraftcad.com/) - Open-source (AGPL-3.0) browser-native 2D/3D architectural floor plan CAD studio with AutoCAD .DXF import/export, scaled Blueprint PDFs, and watertight 3D-print .STL. Draft free in the browser with no signup.
 
 ### 🌐 HOW THE WEB WORKS?
 
