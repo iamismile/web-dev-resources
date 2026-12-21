@@ -216,6 +216,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Get Emoji](https://getemoji.com) - Copy and paste emojis quickly.
 - [Ikonate](https://ikonate.com) - Customizable icons pack.
 - [useAnimations](https://useanimations.com) - Free animated icons.
+- [Gelatin UI Icons](https://gelatinui.com/icons) - Animated SVG icons for React with interactive previews. Includes free and Pro icons.
 - [3dicons](https://www.3dicons.com/) - A collection of over 5000 3D icons and characters with 4k resolution, each icon delivered in 5 color palettes, front and perspective views.
 - [Iconshock](https://www.iconshock.com/) - The biggest icon pack with over 2 million professional icons in +400 icon sets with more than 30 design styles: material, flat, 3d, realistic, iOS, and more.
 
@@ -242,6 +243,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [ReadyTools HTML and CSS Generator](https://www.readytools.co/code-hub/) - Effortlessly create HTML and CSS code with ReadyTools Code Hub. Enhance your website's appearance by copying generated buttons.
 - [Pic2Vector](https://pic2vector.com/) - Free PNG/JPG/WebP to SVG converter that runs locally in the browser (vtracer + WebAssembly). No upload, no signup, no watermark.
 - [Mint 3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) - Paste a GLB or glTF link, preview it live and copy ready-made `<model-viewer>` embed code for HTML, Shopify, WordPress, Wix or React. Free, no signup.
+- [Base64 Image Converter](https://base64image.org/) - Convert images to Base64 data URIs and back in the browser, with ready-to-paste HTML and CSS output and code examples. No upload.
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) - Generate curved, circular and wavy SVG `<textPath>` code with a live preview and path-usage meter so text stays selectable and accessible. Free, no signup.
 
 ### 👓 ACCESSIBILITY
@@ -256,6 +258,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [web.dev](https://web.dev/measure/) - See how your website performs and get actionable tips to improve the user experience.
 - [Lighthouse Metrics](https://lighthouse-metrics.com) - Get quick, easy-to-read insights into your site’s performance using Lighthouse.
 - [StackScan](https://www.stackscan.com) - See the technology stack of any website, or find every site running a given framework, CMS or library.
+- [A7s Analytics (A7s.ai)](https://a7s.ai) - Privacy-first web and AI traffic analytics with a lightweight (<2 KB) MIT cookieless tracker, AI crawler/assistant tracking, and a hosted MCP server (`https://a7s.ai/mcp`). Free plan includes 5 sites, 100K human pageviews/month (AI crawlers and custom events unbilled), and 100 MCP/API queries/month; account required (native payment attribution on paid plans).
 
 ### 📄 TERMINALS FOR WINDOWS
 
@@ -352,8 +355,10 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
+- [ScrapingRabbit](https://scrapingrabbit.com/docs) - REST API that returns public web data as JSON: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google Search and Maps, and SEO checks. 1,000 free credits on sign-up; failed calls are not charged.
 - [TranscriptFetch](https://transcriptfetch.com/docs) - REST API and hosted MCP server for transcripts of YouTube, TikTok and Instagram videos with timestamps, plus YouTube channel and playlist transcripts and video search. 50 free credits on sign-up, paid plans from $5 a month.
 - [AllRatesToday](https://allratestoday.com/open-api/) - Exchange rate REST API with ECB reference rates for about 30 currencies, no key needed. A free API key adds mid-market rates and official central bank and tax authority rates.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free, zero-auth OpenAPI 3.1 medical reference & clinical calculator API (CORS enabled, 60 validated clinical tools, 52 health quiz methodologies, 134,700+ Vietnam medical facilities), 12-tool Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`), and 5 `SKILL.md` agent skills (`v1.2.0`, educational reference only).
 
 ### 🛠 DEVELOPER TOOLS
 
@@ -391,7 +396,11 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [12happy](https://www.12hpy.com/?utm_source=iamismile-web-dev-resources&utm_medium=github-list) - Uptime monitoring for websites, APIs and servers, with public status pages. Free plan: 50 monitors checked every 5 minutes, no credit card.
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
+- [AutoHorse](https://autohorse.top) - Edge-cached GitHub README SVG stat cards, no-OAuth 2026 GitHub Wrapped receipts, and 9 browser-local developer utilities (JSON, JWT, Cron, Regex, Base64/SHA-256, Unix Timestamp). Free and open source with no signup.
 - [PreviewShip](https://previewship.com) - Instant static preview hosting for HTML, Markdown, PDF, and pre-built frontend folders (`dist`/`build`/`out`) with fixed shareable HTTPS URLs via browser, CLI (`npx previewship`), or MCP server (`npx previewship-mcp`). Free tier includes 1 project (15 MB/upload, 5 deploys/day, 3-day retention, no card) plus 24-hour no-signup guest previews.
+- [Qiayan Website ZIP Checker](https://tools.qiayanai.com/tools/website-zip-checker/) - Preview a static site from a ZIP file and find missing assets or filename case mismatches before deployment.
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) - Curated list of command line, Git, API client, database, container and tunnel tools that work across languages, open source and proprietary.
+- [Awesome Local Dev](https://github.com/open-lists/awesome-local-dev) - Curated list of local web development environments and MAMP or XAMPP alternatives, with tools for local HTTPS, mail catching and tunnels.
 - [WebVTT Cue ID Check](https://kit.chcbz.net/tools/webvtt-cue-identifier-uniqueness-review/) - Find repeated cue identifiers by source line in a WebVTT track, for example after joining caption exports. Free, no signup, and the track stays in your browser.
 - [500Toolbox](https://www.500toolbox.com/) - A toolbox of 500+ free tools across 20 categories, including JSON, text, image, PDF and other developer utilities. 467 tools run on the user's device, and 51 heavier conversions process on the server with files deleted after processing.
 
@@ -441,6 +450,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Free Online Developer Tools](https://free-online.dev) - A comprehensive collection of free, lightning-fast, and secure client-side tools for developers, to format JSON, beautify SQL, or decode Base64 strings.
 - [Fomrix](https://fomrix.com/glb-viewer) - Free browser-based GLB preview for checking geometry, materials and textures before web delivery; local viewing needs no account.
 - [Nutilz Date Calculator](https://nutilz.com/date-calculator) - Free browser-based tool to find the difference between two dates or add/subtract days, weeks, months and years. No signup required.
+- [Free Age Calculator](https://free-age-calculator.web-free.site/) - Free browser-based tool to calculate exact age in years, months and days, compare age on another date, count down to the next birthday and check age on a school enrollment cutoff date. No sign-up required.
 - [Nutilz QR Code Scanner](https://nutilz.com/qr-scanner) - Scan and decode QR codes from an uploaded image or live webcam, entirely in the browser — reads URLs, WiFi credentials, vCards and plain text. No upload, no sign-up.
 - [Dev Resources](https://devresourc.es) - Dev Resources has everything for your developer journey, all presented in curated lists.
 - [Themeselection](https://themeselection.com) - Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.
