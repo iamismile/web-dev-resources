@@ -191,6 +191,8 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [befunky](https://www.befunky.com) - BeFunky's all-in-one online Creative Platform has everything you need to easily edit photos, create graphic designs, and make photo collages.
 - [JFIF to JPG](https://jfiftojpg.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome_list&utm_content=iamismile) - Convert JFIF images to JPG or PNG in the browser, no upload and no re-compression, with batch ZIP download.
 - [Offline GIF Editor](https://offlinegifeditor.com/) - Free client-side browser GIF, WebP, and APNG editor to trim, crop, resize, compress, add animated text, and generate sprite sheets with zero file uploads and no sign-up.
+- [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser tools to compress, resize and convert images (JPG, PNG, WebP, AVIF, SVG), plus PDF and video utilities; files are processed on your device and never uploaded.
+- [cv.cm AI Image Upscaler](https://cv.cm/en/image-upscaler/) - Enlarge a photo or illustration 2× or 4× with Real-ESRGAN running in the browser, and save it as PNG, JPG or WebP (up to about 16 megapixels). Free, no signup, the image is not uploaded.
 
 ### 🎨 ILLUSTRATIONS
 
@@ -241,12 +243,14 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Pic2Vector](https://pic2vector.com/) - Free PNG/JPG/WebP to SVG converter that runs locally in the browser (vtracer + WebAssembly). No upload, no signup, no watermark.
 - [Mint 3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) - Paste a GLB or glTF link, preview it live and copy ready-made `<model-viewer>` embed code for HTML, Shopify, WordPress, Wix or React. Free, no signup.
 - [Base64 Image Converter](https://base64image.org/) - Convert images to Base64 data URIs and back in the browser, with ready-to-paste HTML and CSS output and code examples. No upload.
+- [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) - Generate curved, circular and wavy SVG `<textPath>` code with a live preview and path-usage meter so text stays selectable and accessible. Free, no signup.
 
 ### 👓 ACCESSIBILITY
 
 - [Accessibility Blog - Medium](https://uxdesign.cc/designing-for-accessibility-is-not-that-hard-c04cc4779d94) - Seven easy-to-implement guidelines to design a more accessible web.
 - [Accessibility Blog - Dev](https://dev.to/erhannah/13-ways-to-level-up-your-site-s-accessibility-22c6) - 13 ways to level up your site's accessibility.
 - [Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet) - Practical approaches to Universal Design for making your website/webapp accessible to everyone.
+- [WCAGKit Touch Target and Focus Contrast Calculator](https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/) - Free client-side browser tool to verify WCAG 2.2 24x24px target size spacing and focus indicator contrast, with copyable CSS fixes and no login required.
 
 ### 📉 SITE ANALYZERS
 
@@ -349,6 +353,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Tempboxy](https://tempboxy.com/temp-mail-api) - Free, keyless temporary email REST API and hosted MCP server for .com and .edu.pl inboxes with automatic OTP and verification link extraction.
 - [YouTube Transcript API](https://apify.com/johnvc/youtubetranscripts) - API and hosted MCP tool that returns timestamped transcripts and subtitles for up to 100 YouTube videos or Shorts per run as JSON. Paid per video on Apify.
 - [Free LLM API Hub](https://freellmapihub.com/) - Open dataset (MIT) of LLM APIs with a free tier or trial credits, each entry dated and linked to the provider's docs; no-auth JSON API, CSV and llms.txt.
+- [AllRatesToday](https://allratestoday.com/open-api/) - Exchange rate REST API with ECB reference rates for about 30 currencies, no key needed. A free API key adds mid-market rates and official central bank and tax authority rates.
 
 ### 🛠 DEVELOPER TOOLS
 
@@ -361,6 +366,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [JSON Server](https://github.com/typicode/json-server) - Get a full fake REST API with zero coding in less than 30 seconds (seriously). Created with <3 for front-end developers who need a quick back-end for prototyping and mocking.
 - [JSONing](https://jsoning.com/api/) - Instantly Mock a REST API from a JSON Object for Testing and Prototyping.
 - [Jsonic](https://jsonic.io) - Free in-browser toolkit to format, validate, and repair JSON, convert JSON to CSV/YAML/XML, and decode JWTs. No signup, runs entirely client-side.
+- [Formatide JSON to CSV](https://formatide.com/json-to-csv) - Export flat JSON arrays with a chosen column order and comma, semicolon, tab or pipe delimiters. Free, with batch ZIP export and no account or file upload.
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - Free browser-local preflight checker for Shopify product CSV files with exact row and column findings and conservative fixes. No signup or file upload.
 - [HTTP Status Codes Reference](https://nutilz.com/http-status-codes) - Searchable reference for every HTTP status code (1xx-5xx) with plain-English explanations and usage guidance. Free, no signup required.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses. No account or API request needed.
@@ -386,6 +392,8 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [PdfWord](https://pdfwordtools.pages.dev) - 61 free PDF tools that run 100% in your browser, no signup, no watermark.
 - [NoCert](https://nocert.io/) - Monitors public and internal TLS certificates and sends alerts before they expire. Free plan for professional use with 50 active certificates; account required.
 - [PreviewShip](https://previewship.com) - Instant static preview hosting for HTML, Markdown, PDF, and pre-built frontend folders (`dist`/`build`/`out`) with fixed shareable HTTPS URLs via browser, CLI (`npx previewship`), or MCP server (`npx previewship-mcp`). Free tier includes 1 project (15 MB/upload, 5 deploys/day, 3-day retention, no card) plus 24-hour no-signup guest previews.
+- [WebVTT Cue ID Check](https://kit.chcbz.net/tools/webvtt-cue-identifier-uniqueness-review/) - Find repeated cue identifiers by source line in a WebVTT track, for example after joining caption exports. Free, no signup, and the track stays in your browser.
+- [500Toolbox](https://www.500toolbox.com/) - A toolbox of 500+ free tools across 20 categories, including JSON, text, image, PDF and other developer utilities. 467 tools run on the user's device, and 51 heavier conversions process on the server with files deleted after processing.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
@@ -405,6 +413,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [PerfectBugReport.io](https://www.perfectbugreport.io/) - A simple checklist of the essential items to include in bug reports.
 - [Swavent Guides](https://swavent.com/en/guides) - Expert Shopify guides for store owners, with practical step-by-step guides on Shopify development, speed, SEO and store setup.
 - [Aethel](https://aethel.pro/practice) - Free interview practice for developer roles and levels, no account; each answer gets an instant check that quotes your own words.
+- [Código ao Ponto](https://codigoaoponto.com/en/tools) - Free online tools for developers and QA: generators and validators for Brazilian CPF, CNPJ, RG and CNH, test credit cards (Luhn), JWT decoder, regex tester, cron and JSON utilities.
 
 ### 🧑 RESUME
 
