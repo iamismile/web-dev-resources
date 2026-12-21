@@ -448,6 +448,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Free Online Developer Tools](https://free-online.dev) - A comprehensive collection of free, lightning-fast, and secure client-side tools for developers, to format JSON, beautify SQL, or decode Base64 strings.
 - [Fomrix](https://fomrix.com/glb-viewer) - Free browser-based GLB preview for checking geometry, materials and textures before web delivery; local viewing needs no account.
 - [Nutilz Date Calculator](https://nutilz.com/date-calculator) - Free browser-based tool to find the difference between two dates or add/subtract days, weeks, months and years. No signup required.
+- [Free Age Calculator](https://free-age-calculator.web-free.site/) - Free browser-based tool to calculate exact age in years, months and days, compare age on another date, count down to the next birthday and check age on a school enrollment cutoff date. No sign-up required.
 - [Nutilz QR Code Scanner](https://nutilz.com/qr-scanner) - Scan and decode QR codes from an uploaded image or live webcam, entirely in the browser — reads URLs, WiFi credentials, vCards and plain text. No upload, no sign-up.
 - [Dev Resources](https://devresourc.es) - Dev Resources has everything for your developer journey, all presented in curated lists.
 - [Themeselection](https://themeselection.com) - Selected high quality, modern design, professional and easy-to-use Free Admin Dashboard Template, HTML Themes and UI Kits to create your applications faster.
