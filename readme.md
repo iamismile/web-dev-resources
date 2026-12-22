@@ -245,6 +245,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Mint 3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) - Paste a GLB or glTF link, preview it live and copy ready-made `<model-viewer>` embed code for HTML, Shopify, WordPress, Wix or React. Free, no signup.
 - [Base64 Image Converter](https://base64image.org/) - Convert images to Base64 data URIs and back in the browser, with ready-to-paste HTML and CSS output and code examples. No upload.
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) - Generate curved, circular and wavy SVG `<textPath>` code with a live preview and path-usage meter so text stays selectable and accessible. Free, no signup.
+- [SpokesX Video Embed & Lite Facade Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) - Generate zero-CLS HTML5 `<video>`, click-to-play Lite Facade, React/JSX, Next.js and Tailwind CSS video embed code with Core Web Vitals payload simulation and WCAG 2.2 AA focus checks. Free, no signup.
 
 ### 👓 ACCESSIBILITY
 
