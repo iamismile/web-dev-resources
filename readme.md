@@ -259,6 +259,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Lighthouse Metrics](https://lighthouse-metrics.com) - Get quick, easy-to-read insights into your site’s performance using Lighthouse.
 - [StackScan](https://www.stackscan.com) - See the technology stack of any website, or find every site running a given framework, CMS or library.
 - [A7s Analytics (A7s.ai)](https://a7s.ai) - Privacy-first web and AI traffic analytics with a lightweight (<2 KB) MIT cookieless tracker, AI crawler/assistant tracking, and a hosted MCP server (`https://a7s.ai/mcp`). Free plan includes 5 sites, 100K human pageviews/month (AI crawlers and custom events unbilled), and 100 MCP/API queries/month; account required (native payment attribution on paid plans).
+- [Seonix AI Crawler Checker](https://seonix.ai/tools/ai-crawler-checker) - See which AI crawlers a website's robots.txt allows or blocks and the rule that decided it. Free, no signup.
 
 ### 📄 TERMINALS FOR WINDOWS
 
