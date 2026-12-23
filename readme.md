@@ -358,6 +358,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [ScrapingRabbit](https://scrapingrabbit.com/docs) - REST API that returns public web data as JSON: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Walmart, Google Search and Maps, and SEO checks. 1,000 free credits on sign-up; failed calls are not charged.
 - [AllRatesToday](https://allratestoday.com/open-api/) - Exchange rate REST API with ECB reference rates for about 30 currencies, no key needed. A free API key adds mid-market rates and official central bank and tax authority rates.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free, zero-auth OpenAPI 3.1 medical reference & clinical calculator API (CORS enabled, 60 validated clinical tools, 52 health quiz methodologies, 134,700+ Vietnam medical facilities), 12-tool Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`), and 5 `SKILL.md` agent skills (`v1.2.0`, educational reference only).
+- [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown) - REST API that turns web pages, PDF, Word, PowerPoint and Excel links into clean Markdown, up to 1,000 URLs per run. Paid per page on Apify; failed pages are not charged.
 
 ### 🛠 DEVELOPER TOOLS
 
