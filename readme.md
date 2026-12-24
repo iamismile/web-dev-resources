@@ -177,6 +177,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Color Palettes](https://www.readytools.co/color-palette/) - Free categorized Color Palettes for your projects. Get hex and rgb codes.
 - [Color Contrast Checker](https://www.readytools.co/color/color-contrast-checker/) - Check color contrast easily to ensure your designs are accessible and visually appealing.
 - [Color Gradient Generator](https://www.readytools.co/color/color-gradient-generator/) - Create stunning color gradients effortlessly.
+- [Hex Opacity Calculator](https://z-ax.com/hexcolor/hex-opacity-calculator/) - Turn a color and an opacity percentage into an 8-digit HEX code (#RRGGBBAA) and rgba(), with the full 0 to 100% alpha table.
 
 ### 📷 IMAGE RESOURCES
 
