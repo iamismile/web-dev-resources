@@ -252,6 +252,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Accessibility Blog - Dev](https://dev.to/erhannah/13-ways-to-level-up-your-site-s-accessibility-22c6) - 13 ways to level up your site's accessibility.
 - [Accessibility Cheatsheet](https://moritzgiessmann.de/accessibility-cheatsheet) - Practical approaches to Universal Design for making your website/webapp accessible to everyone.
 - [WCAGKit Touch Target and Focus Contrast Calculator](https://wcag.packdemo.com/tools/touch-target-and-contrast-checker/) - Free client-side browser tool to verify WCAG 2.2 24x24px target size spacing and focus indicator contrast, with copyable CSS fixes and no login required.
+- [AuditSeal EU EAA Accessibility Statement Generator](https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/) - Free browser-local generator for EN 301 549, EU EAA, German BFSG, and French RGAA accessibility statements with instant Markdown and HTML export and no signup.
 
 ### 📉 SITE ANALYZERS
 
