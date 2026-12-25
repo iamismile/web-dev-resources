@@ -371,6 +371,8 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [JSONing](https://jsoning.com/api/) - Instantly Mock a REST API from a JSON Object for Testing and Prototyping.
 - [Jsonic](https://jsonic.io) - Free in-browser toolkit to format, validate, and repair JSON, convert JSON to CSV/YAML/XML, and decode JWTs. No signup, runs entirely client-side.
 - [Formatide JSON to CSV](https://formatide.com/json-to-csv) - Export flat JSON arrays with a chosen column order and comma, semicolon, tab or pipe delimiters. Free, with batch ZIP export and no account or file upload.
+- [MarkupSprig XML to JSON](https://markupsprig.com/) - Convert XML to JSON in the browser, with attributes kept, text left as text and repeated elements turned into arrays. Also converts repeating XML records to CSV. No signup or upload.
+- [Number Base Converter](https://base-converter.com/) - Convert integers between binary, decimal and hexadecimal in the browser, exact beyond 64 bits.
 - [CSV SafeCheck](https://csv-safecheck.pages.dev/) - Free browser-local preflight checker for Shopify product CSV files with exact row and column findings and conservative fixes. No signup or file upload.
 - [HTTP Status Codes Reference](https://nutilz.com/http-status-codes) - Searchable reference for every HTTP status code (1xx-5xx) with plain-English explanations and usage guidance. Free, no signup required.
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser-local checks for authentication, quota, rate-limit and SSE failures in saved AI API responses. No account or API request needed.
