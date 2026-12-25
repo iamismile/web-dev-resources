@@ -245,6 +245,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Mint 3D Model Embed Generator](https://mint.gg/3d-model-embed-generator) - Paste a GLB or glTF link, preview it live and copy ready-made `<model-viewer>` embed code for HTML, Shopify, WordPress, Wix or React. Free, no signup.
 - [Base64 Image Converter](https://base64image.org/) - Convert images to Base64 data URIs and back in the browser, with ready-to-paste HTML and CSS output and code examples. No upload.
 - [WarpImage SVG textPath Generator](https://warpimage.com/dev/textpath-generator) - Generate curved, circular and wavy SVG `<textPath>` code with a live preview and path-usage meter so text stays selectable and accessible. Free, no signup.
+- [SchemaMint](https://schemamint.pages.dev) - Browser-local Schema.org JSON-LD generator, @graph entity merger, Google Rich Result validator, and SERP/OpenGraph previewer. Free, no signup, zero uploads.
 
 ### 👓 ACCESSIBILITY
 
