@@ -219,6 +219,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Gelatin UI Icons](https://gelatinui.com/icons) - Animated SVG icons for React with interactive previews. Includes free and Pro icons.
 - [3dicons](https://www.3dicons.com/) - A collection of over 5000 3D icons and characters with 4k resolution, each icon delivered in 5 color palettes, front and perspective views.
 - [Iconshock](https://www.iconshock.com/) - The biggest icon pack with over 2 million professional icons in +400 icon sets with more than 30 design styles: material, flat, 3d, realistic, iOS, and more.
+- [IconZebra](https://www.iconzebra.com) - 23,366 free SVG & PNG icons from 14 open-source sets with one-click SVG, JSX, Vue, and Data URI copy. No sign-up required.
 
 ### ⚙ GENERATORS
 
