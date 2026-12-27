@@ -437,6 +437,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [CVExpert ATS Health Check](https://cvexpert.com/tools/ats-health-check) - Free, private, no-sign-up checks for common ATS readability issues. It runs in the browser and does not simulate an employer's ATS verdict.
 - [Open Resume](https://www.open-resume.com/) - Open Resume is an open source Resume builder and parser.
 - [Resumegrade](https://resumegrade.ai) - An AI-based resume grading system that provides actionable feedback to improve your resume.
+- [JobBlynt](https://jobblynt.com/jobblynt/ats-resume-check/) - Free resume check without sign-up. Tests whether the text, reading order, headings and contact details in your PDF can be read by software.
 
 ### 📦 OTHERS
 
