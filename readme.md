@@ -478,6 +478,8 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 
 ---
 
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based data tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, merge, split, convert and view data with no signup. Files stay in the browser.
+
 ## Contributing
 
 Contributions are welcome and appreciated. Please read [CONTRIBUTING guidelines](.github/CONTRIBUTING.md) and review our [Code of Conduct](.github/CODE_OF_CONDUCT.md).
