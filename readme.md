@@ -402,6 +402,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Awesome Local Dev](https://github.com/open-lists/awesome-local-dev) - Curated list of local web development environments and MAMP or XAMPP alternatives, with tools for local HTTPS, mail catching and tunnels.
 - [WebVTT Cue ID Check](https://kit.chcbz.net/tools/webvtt-cue-identifier-uniqueness-review/) - Find repeated cue identifiers by source line in a WebVTT track, for example after joining caption exports. Free, no signup, and the track stays in your browser.
 - [500Toolbox](https://www.500toolbox.com/) - A toolbox of 500+ free tools across 20 categories, including JSON, text, image, PDF and other developer utilities. 467 tools run on the user's device, and 51 heavier conversions process on the server with files deleted after processing.
+- [Zipline](https://zipline.fast) - Linux runners for GitHub Actions: change the `runs-on` line of a job and it runs on a hosted machine with 2 to 64 vCPU. 12,000 vCPU-minutes free every month, then $0.001 each.
 
 ### 📖 ONLINE LEARNING RESOURCES
 
