@@ -193,6 +193,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Offline GIF Editor](https://offlinegifeditor.com/) - Free client-side browser GIF, WebP, and APNG editor to trim, crop, resize, compress, add animated text, and generate sprite sheets with zero file uploads and no sign-up.
 - [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser tools to compress, resize and convert images (JPG, PNG, WebP, AVIF, SVG), plus PDF and video utilities; files are processed on your device and never uploaded.
 - [cv.cm AI Image Upscaler](https://cv.cm/en/image-upscaler/) - Enlarge a photo or illustration 2× or 4× with Real-ESRGAN running in the browser, and save it as PNG, JPG or WebP (up to about 16 megapixels). Free, no signup, the image is not uploaded.
+- [GenPlenty](https://genplenty.com/) - Generate a product image or revise an uploaded photo with text instructions for a landing page. Paid credits.
 
 ### 🎨 ILLUSTRATIONS
 
