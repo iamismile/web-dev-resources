@@ -185,6 +185,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [Pexels](https://www.pexels.com) - Free stock photos.
 - [Pixabay](https://pixabay.com) - Free image or video.
 - [LOADING.IO](https://loading.io) - Free spinner for your projects.
+- [Loading](https://loading.onemilliontools.com) - Free gallery of loading animations drawn from mathematics, nature and old mechanical drawings, with adjustable colours, speed and size and copyable HTML or React.
 - [LottieFiles](https://lottiefiles.com) - LottieFiles is a collection of animations designed for Lottie - gone are the days of bugging your developer.
 - [removebg](https://www.remove.bg) - Remove Image Background.
 - [Remove Photo Data](https://removephotodata.com/) - Remove personal data from photos before sharing them on the internet.
