@@ -83,6 +83,7 @@ Maintained by [Ismile Hossain](https://github.com/iamismile) · [Twitter](https:
 - [ASCII Table](https://asciitable.co) - Searchable ASCII reference with decimal, hex, octal, binary, HTML entity, and escape codes for every character, plus Windows-1252, Latin-1, and code page 437. Free, no signup.
 
 - [WebCheatSheet](https://webcheatsheet.com) - Free web-development tutorials and reference guides for HTML, CSS, JavaScript, PHP and SQL.
+- [DeskCheatSheet](https://deskcheatsheet.com/) - Free, no-signup cheat sheets for Excel, Google Sheets, SQL, regex and Windows 11, plus client-side browser tools such as a SQL formatter and regex tester.
 
 ### 🎭 DESIGN TOOLS
 
